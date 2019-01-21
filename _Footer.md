@@ -1,1 +1,1 @@
-`&copy; Manobala Selvaraj`
+© Manobala Selvaraj
